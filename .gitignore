@@ -1,0 +1,10 @@
+models/
+*.gguf
+*.jsafetensors
+*.db
+.venv/
+__pycache__/
+node_modules/
+build/
+target/
+.env
